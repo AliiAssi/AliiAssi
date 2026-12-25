@@ -24,4 +24,4 @@ I also hold a master's degree in data science from the Lebanese University. My t
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ali-assii/)
+[aliassii2025@gmail.com](mailto:aliassii2025@gmail.com) | [LinkedIn](https://www.linkedin.com/in/ali-assii/)
