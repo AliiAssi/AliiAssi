@@ -10,7 +10,7 @@ A store for Lebanese goods with Arabic and English search, an AI shopping assist
 **[Loto Checker](https://github.com/AliiAssi/loto-checker)** ([website](https://loto-checker.ticket-checker-backend.workers.dev))<br>
 Takes a photo of a Lebanese Loto ticket and says if it won, in plain Arabic. Built for people who find small print hard to read. Cloudflare Workers, React, React Native.
 
-**[University RAG chatbot](https://github.com/AliiAssi/rag-chatbot-project)**<br>
+**[University RAG chatbot](https://github.com/AliiAssi/rag-chatbot)**<br>
 Answers questions about a university from its own files, using only open-source models on a free Colab GPU. LangChain, FAISS, Llama 2, React.
 
 ## What I work with
