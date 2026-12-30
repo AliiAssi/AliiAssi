@@ -4,13 +4,13 @@ I'm a Full Stack AI Engineer in Beirut. At [Kamkalima](https://kamkalima.com), a
 
 ## Projects
 
-**[BEIT](https://github.com/AliiAssi/ai-commerce)** ([live demo](https://beit-lebanon.vercel.app/))<br>
+**[BEIT](https://github.com/AliiAssi/ai-commerce)** ([live link](https://beit-lebanon.vercel.app/))<br>
 A store for Lebanese goods with Arabic and English search, an AI shopping assistant, and an MCP server that outside agents can use. Next.js, FastAPI, Postgres with pgvector, OpenTofu.
 
-**[Akeed](https://github.com/AliiAssi/akeed)** ([website](https://akeed.pages.dev))<br>
+**[Akeed](https://github.com/AliiAssi/akeed)** ([live link](https://akeed.pages.dev))<br>
 Reads supplier invoices from photos in Arabic and English, asks about the numbers it is not sure of, and puts the approved ones in Excel. Cloudflare Workers, React, Gemini.
 
-**[Loto Checker](https://github.com/AliiAssi/loto-checker)** ([website](https://loto-checker.ticket-checker-backend.workers.dev))<br>
+**[Loto Checker](https://github.com/AliiAssi/loto-checker)** ([live link](https://loto-checker.ticket-checker-backend.workers.dev))<br>
 Takes a photo of a Lebanese Loto ticket and says if it won, in plain Arabic. Built for people who find small print hard to read. Cloudflare Workers, React, React Native.
 
 **[University RAG chatbot](https://github.com/AliiAssi/university-rag-chatbot)**<br>
